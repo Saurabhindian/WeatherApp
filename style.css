@@ -1,0 +1,94 @@
+ /* *{
+    margin: 0%;
+    padding: 0%;
+
+}
+.container{
+    height: 100vh;
+    width: 100%;
+    background-color: aqua;
+    
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+.Weather-container{
+    color: black;
+}
+.temperature{
+    font-size: 4.5rem;
+
+}
+
+.location_time{
+    font-size: 2rem;
+    background-color: rgb(194, 200, 188);
+    shape-margin: 20px;
+    box-shadow: 5px;
+    text-shadow: 10px;
+    border-radius: 10px;
+}
+.condition{
+    margin: 0.5rem;
+    margin-left: 0.5rem;
+   
+}
+nav{
+    height: 100px;
+    font-size: 0.5rem;
+    font-style: oblique;
+    
+    display:flex;
+    justify-content: center;
+}
+.search_Area{
+    padding: 1rem 0;
+    border-top-right-radius: 10rem;
+    font-size: 1.5rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    background-color:transparent;
+    
+} 
+
+  */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  text-align: center;
+  background-color: rgba(0, 0, 0, 0.3);
+  padding: 30px;
+  border-radius: 12px;
+  width: 300px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  width: 170px;
+}
+
+button {
+  padding: 10px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.weather-info {
+  margin-top: 20px;
+}
+
+.hidden {
+  display: none;
+}
